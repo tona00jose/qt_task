@@ -1,0 +1,60 @@
+module KayakProRace
+typeinfo KayakProRace_App.qmltypes
+prefer :/KayakProRace/
+App 1.0 App.qml
+Main 1.0 Main.qml
+FirstScreen 1.0 FirstScreen.qml
+SetBluetoothAddress 1.0 SetBluetoothAddress.qml
+Racing 1.0 Racing.qml
+QuickStartGuide 1.0 QuickStartGuide.qml
+Features 1.0 Features.qml
+HistoryScreen 1.0 HistoryScreen.qml
+LoginScreen 1.0 LoginScreen.qml
+RegisterScreen 1.0 RegisterScreen.qml
+CompetitionList 1.0 CompetitionList.qml
+CompetitionReady 1.0 CompetitionReady.qml
+CompetitionAdd 1.0 CompetitionAdd.qml
+CompetitionRace 1.0 CompetitionRace.qml
+CompetitionHistory 1.0 CompetitionHistory.qml
+Profile 1.0 Profile.qml
+ForgotPassword 1.0 ForgotPassword.qml
+ResetPassword 1.0 ResetPassword.qml
+SprintPage 1.0 RedBullSprintQml/SprintPage.qml
+SprintTitle 1.0 RedBullSprintQml/SprintTitle.qml
+SprintChallengeBanner 1.0 RedBullSprintQml/SprintChallengeBanner.qml
+SprintPanel 1.0 RedBullSprintQml/SprintPanel.qml
+SprintButton 1.0 RedBullSprintQml/SprintButton.qml
+SprintField 1.0 RedBullSprintQml/SprintField.qml
+SprintText 1.0 RedBullSprintQml/SprintText.qml
+SprintGenderSelector 1.0 RedBullSprintQml/SprintGenderSelector.qml
+SprintTaperedUnderline 1.0 RedBullSprintQml/SprintTaperedUnderline.qml
+SprintBrandLogos 1.0 RedBullSprintQml/SprintBrandLogos.qml
+SprintEventHeading 1.0 RedBullSprintQml/SprintEventHeading.qml
+SprintExperienceRibbon 1.0 RedBullSprintQml/SprintExperienceRibbon.qml
+SprintReadyHeading 1.0 RedBullSprintQml/SprintReadyHeading.qml
+SprintParticipantPanel 1.0 RedBullSprintQml/SprintParticipantPanel.qml
+SprintInstructionCard 1.0 RedBullSprintQml/SprintInstructionCard.qml
+SprintWaitingStatus 1.0 RedBullSprintQml/SprintWaitingStatus.qml
+SprintActionButton 1.0 RedBullSprintQml/SprintActionButton.qml
+SprintRaceTopLayout 1.0 RedBullSprintQml/SprintRaceTopLayout.qml
+SprintRaceHeaderContent 1.0 RedBullSprintQml/SprintRaceHeaderContent.qml
+SprintRaceParticipantContent 1.0 RedBullSprintQml/SprintRaceParticipantContent.qml
+SprintLiveTimer 1.0 RedBullSprintQml/SprintLiveTimer.qml
+SprintRaceMetricCard 1.0 RedBullSprintQml/SprintRaceMetricCard.qml
+SprintRaceDistanceTrack 1.0 RedBullSprintQml/SprintRaceDistanceTrack.qml
+SprintLeaderboardHeader 1.0 RedBullSprintQml/SprintLeaderboardHeader.qml
+SprintLeaderboardPanel 1.0 RedBullSprintQml/SprintLeaderboardPanel.qml
+SprintLeaderboardCategoryHeader 1.0 RedBullSprintQml/SprintLeaderboardCategoryHeader.qml
+SprintLeaderboardTableHeader 1.0 RedBullSprintQml/SprintLeaderboardTableHeader.qml
+SprintLeaderboardRankRow 1.0 RedBullSprintQml/SprintLeaderboardRankRow.qml
+SprintLeaderboardRankList 1.0 RedBullSprintQml/SprintLeaderboardRankList.qml
+SprintRaceResultPopup 1.0 RedBullSprintQml/SprintRaceResultPopup.qml
+SprintSpeedometerIcon 1.0 RedBullSprintQml/SprintSpeedometerIcon.qml
+RegistrationScreen 1.0 RedBullSprintQml/RegistrationScreen.qml
+WaitingScreen 1.0 RedBullSprintQml/WaitingScreen.qml
+RaceScreen 1.0 RedBullSprintQml/RaceScreen.qml
+LeaderboardScreen 1.0 RedBullSprintQml/LeaderboardScreen.qml
+SprintFooter 1.0 RedBullSprintQml/SprintFooter.qml
+SprintHeader 1.0 RedBullSprintQml/SprintHeader.qml
+depends QtQuick
+
